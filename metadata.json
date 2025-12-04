@@ -1,0 +1,7 @@
+{
+  "name": "Discord Staff Manager",
+  "description": "A comprehensive dashboard for Discord staff time tracking, management, and embed building with webhook integration.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
