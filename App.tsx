@@ -31,10 +31,10 @@ export default function App() {
 
   // Settings
   const [settings, setSettings] = useState({
-    webhookUrl: '', // In a real app, load from DB. Here user inputs it.
-    clientId: '',
-    guildId: '',
-    requiredRoleId: ''
+    webhookUrl: 'https://discord.com/api/webhooks/1444444487219679364/ZZJcgslKbMNl4y80lrbpoxo8G0ORLkOp3Q-1WmIFxBUEyW6qxBrU8hlX4VFmrklCCHCq', // In a real app, load from DB. Here user inputs it.
+    clientId: '1444436322147242134',
+    guildId: '1431304799042670612',
+    requiredRoleId: '1431304799059579036'
   });
   const [showSettings, setShowSettings] = useState(false);
 
